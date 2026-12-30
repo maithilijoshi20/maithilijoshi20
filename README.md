@@ -1,4 +1,4 @@
-### hi, i'm Maithili 🌱
+### hi, i'm maithili 🌱
 
 i like figuring out what happens under the hood when language models run
 
